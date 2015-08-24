@@ -1,6 +1,6 @@
 # Remarques tests API Sens'it
 
-Tests réalisé à l'aide des utilitaires suivants :
+Tests réalisés à l'aide des utilitaires suivants :
 
 - [cURL](http://curl.haxx.se/)
 - [jq](https://stedolan.github.io/jq/)
